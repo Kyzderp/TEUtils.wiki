@@ -15,5 +15,4 @@ This mod uses LiteLoader!
 Once you have LiteLoader, the rest is easy. Simply download the TEUtils mod from the below link and drag it into the "mods" folder under the .minecraft folder.
 
 ####Download Links####
-####1.8####
-* [Version 1.1.0](http://www.mediafire.com/download/wrle7byx1al9m1t/mod_TEUtils_1.1.0_mc1.8.litemod)
+Download the mod from here! https://github.com/Kyzderp/TEUtils/releases
